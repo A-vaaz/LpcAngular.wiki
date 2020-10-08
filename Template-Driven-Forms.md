@@ -119,18 +119,6 @@ ul
 
 <div class=WordSection1>
 
-<h1 dir=RTL style='text-align:justify'><span lang=FA style='font-family:"B Nazanin"'>رو&#1740;کردها&#1740;
-ا&#1740;جاد فرم در انگولار       </span></h1>
-
-<p class=MsoListParagraphCxSpFirst dir=RTL style='text-align:justify;
-text-indent:-18.0pt'><span style='font-family:"B Nazanin"'>1-<span
-style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp; </span></span><span
-dir=RTL></span><span dir=LTR>Template Driven</span></p>
-
-<p class=MsoListParagraphCxSpLast dir=RTL style='text-align:justify;text-indent:
--18.0pt'><span style='font-family:"B Nazanin"'>2-<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;
-</span></span><span dir=RTL></span><span dir=LTR>Reactive Approach</span></p>
-
 <h1 dir=RTL style='text-align:justify'><span lang=FA style='font-family:"B Nazanin"'>ا&#1740;جاد
 فرم با رو&#1740;کرد </span><span dir=LTR>Template Deriven</span></h1>
 
